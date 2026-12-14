@@ -1,0 +1,5 @@
+{
+  "name": "refub",
+  "version": "0.1.0",
+  "description": "Case fold checks for UUIDs and IDs (typescript, single file, no dependencies)"
+}
